@@ -6,7 +6,7 @@ function content(){
 
 $(window).on("DOMContentLoaded", function(){
   var loader = $(".loader");
-  loader.fadeOut(500, function() {
+  loader.fadeOut(200, function() {
     content();
   });
 });

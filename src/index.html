@@ -18,9 +18,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
     <script src="js/isotope.pkgd.min.js"></script>
-    <script src="js/zoom-in-image-on-hover.js"></script>
-     <!-- Font Awesome Icon Library -->
-    <script src="https://kit.fontawesome.com/8848d2d9d9.js" crossorigin="anonymous"></script>
     <!-- Favicons -->
     <link rel="apple-touch-icon" sizes="180x180" href="./img/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon-32x32.png">
@@ -175,6 +172,25 @@
 
 
     </style>
+    <script>
+      $(window).on('load', function() {
+    
+        const thumbnails = document.querySelectorAll(".thumb-img");
+
+        thumbnails.forEach(element => {
+            element.addEventListener("mouseover", function (){
+                element.style.backgroundSize = "125%";
+            })
+        });
+
+        thumbnails.forEach(element => {
+            element.addEventListener("mouseleave", function (){
+                element.style.backgroundSize = "100%";
+            })
+        });
+
+      });
+    </script>
 </head>
 <body class="font-sans dark:bg-slate-light" style="position: fixed;">
   <div class="loader w-screen h-screen grid place-content-center justify-center bg-white dark:bg-slate-light">
@@ -223,7 +239,7 @@
               <!-- Current: "text-blue-light hover:text-gray-mid hover:text-gray-mid" -->
               <a href="https://www.sc-design.uk/" class="text-black dark:text-white px-3 py-2 text-sm font-medium" aria-current="page">Home</a>
               <a href="https://www.sc-design.uk/about" class="text-blue-light hover:text-gray-mid dark:text-teal dark:hover:text-gray-300 px-3 py-2 text-sm font-medium">About</a>
-              <a href="mailto:stevie@sc-design.uk" class="text-blue-light dark:text-teal dark:border-teal hover:text-white dark:hover:border-teal dark:hover:text-white hover:border-white hover:bg-gray-mid dark:hover:bg-teal border border-blue-light rounded-md px-3 py-2 text-sm font-medium transition">Get In Touch</a>
+              <a href="https://www.sc-design.uk/contact" class="text-blue-light hover:text-gray-mid dark:text-teal dark:hover:text-gray-300 block rounded-md text-base px-3 py-2 text-sm font-medium">Contact</a>
             </div>
           </div>
         </div>
@@ -234,9 +250,9 @@
     <div class="hidden" id="mobile-menu">
       <div class="space-y-1 px-2 pb-3 pt-2">
        <!-- Current: "text-blue-light text-gray-300 hover:bg-gray-mid hover:text-gray-mid" -->
-        <a href="https://www.sc-design.uk/" class="text-black text-black dark:text-white block rounded-md px-3 py-2 text-base font-medium text-sm" aria-current="page">Home</a>
+        <a href="https://www.sc-design.uk/" class="text-black dark:text-white block rounded-md px-3 py-2 text-base font-medium text-sm" aria-current="page">Home</a>
         <a href="https://www.sc-design.uk/about" class="text-blue-light hover:text-gray-mid dark:text-teal dark:hover:text-gray-300 block rounded-md text-base px-3 py-2 text-sm font-medium">About</a>
-        <a href="#contact-info-details" class="text-blue-light dark:text-teal dark:hover:text-white dark:hover:border-teal hover:bg-gray-mid dark:hover:bg-teal dark:border-teal hover:text-white block rounded-md px-3 py-2 text-base border border-blue-light font-medium transition">Get In Touch</a>
+        <a href="https://www.sc-design.uk/contact" class="text-blue-light hover:text-gray-mid dark:text-teal dark:hover:text-gray-300 block rounded-md text-base px-3 py-2 text-sm font-medium">Contact</a>
       </div>
     </div>
   </nav>  
@@ -244,11 +260,11 @@
     <section class="hero bg-white dark:bg-slate-light w-full flex justify-center">
         <div class= "md:max-w-screen-lg w-full mt-48 mb-24 md:mt-60 md:mb-36 relative px-5">
             <div class="badge animate-spin-slow spin-slow absolute rounded-full">
-              <img src="./img/badge.png" alt="Badge: Illustration, Graphic Design, Web Development" height="150" width="150"/>
+              <img src="./img/badge.webp" alt="Badge: Illustration, Graphic Design, Web Development" height="150" width="150"/>
             </div>
             <div class="text-4xl md:text-7xl font-bold text-blue-light dark:text-teal">Hello, I'm Stevie.<br>A graphic designer working from Liverpool in the UK.</div>
             <div class="md:w-[50rem] w-full text-gray-600 my-6 dark:text-gray-100 text-2xl">With experience in Front-end Development, Publication and Logo Design. I help businesses to connect with their audience through design and creativity. I'm available for independent projects and collaborations.</div>
-            <a href="mailto:stevie@sc-design.uk" class="border border-blue-light hover:border-white dark:hover:border-teal text-blue-light dark:text-teal dark:border-teal hover:bg-gray-mid dark:hover:bg-teal hover:text-white dark:hover:text-white text-xl font-light px-6 py-3 rounded transition">Get In Touch</a>
+            <a href="https://www.sc-design.uk/contact" class="border border-blue-light hover:border-white dark:hover:border-teal text-blue-light dark:text-teal dark:border-teal hover:bg-gray-mid dark:hover:bg-teal hover:text-white dark:hover:text-white text-xl font-light px-6 py-3 rounded transition">Get In Touch</a>
         </div>
     </section>
 
@@ -265,7 +281,7 @@
                 <ul class="projects-filter max-w-screen-sm grid grid-cols-2 sm:grid-cols-4 sm:gap-4 gap-1 text-center p-5 mx-auto">
                     <li id="all" class="border border-white hover:bg-gray-mid dark:hover:bg-teal dark:hover:border-teal hover:border-gray-mid hover:text-white font-light px-5 py-2 rounded transition">All</li>
                     <li id="digital" class="border border-white hover:bg-gray-mid dark:hover:bg-teal dark:hover:border-teal hover:border-gray-mid hover:text-white font-light px-5 py-2 rounded transition">Digital</li>
-                    <li id="logo" class="border border-white hover:bg-gray-mid dark:hover:bg-teal dark:hover:border-teal hover:border-gray-mid hover:text-white font-light px-5 py-2 rounded transition">Logo</li>
+                    <li id="logo" class="border border-white hover:bg-gray-mid dark:hover:bg-teal dark:hover:border-teal hover:border-gray-mid hover:text-white font-light px-5 py-2 rounded transition">Logo Design</li>
                     <li id="print" class="border border-white hover:bg-gray-mid dark:hover:bg-teal dark:hover:border-teal hover:border-gray-mid hover:text-white font-light px-5 py-2 rounded transition">Print</li>
                 </ul>
 
@@ -299,11 +315,12 @@
                     </div>
                     </a>
 
-                  <a href="https://www.sc-design.uk/steph-peckham" class="overlay hover:opacity-80 transition project print card" style="border-radius: 0px; text-align: left; overflow: hidden;">
+                  <a href="https://www.sc-design.uk/steph-peckham" class="overlay hover:opacity-80 transition project print logo card" style="border-radius: 0px; text-align: left; overflow: hidden;">
                     <div class="thumb-img" style="background-position: center; background-image: url('./img/thumbnails-1.webp'); background-size: 105%; min-height: 225px; width: 100%; margin-bottom: 1em;"></div>
                     <div class="pb-5 px-2">
                       <div class="text-xl">Steph Peckham</div>
                       <button type="button" class="py-2 border rounded px-3 py-1 mt-2 disabled:text-white disabled:border-white dark:disabled:text-white disabled:shadow-none dark:disabled:border-white dark:disabled:bg-slate-mid text-sm" disabled>Logo Design</button>     
+                      <button type="button" class="py-2 border rounded px-3 py-1 mt-2 disabled:text-white disabled:border-white dark:disabled:text-white disabled:shadow-none dark:disabled:border-white dark:disabled:bg-slate-mid text-sm" disabled>Print</button>     
                     </div>
                   </a>
 
@@ -365,7 +382,7 @@
                       </div>
                   </a>  
                   
-                  <a href="https://www.sc-design.uk/lady-lever" class="overlay hover:opacity-80 transition project print card" style="border-radius: 0px; text-align: left; overflow: hidden;">
+                  <a href="https://www.sc-design.uk/lady-lever" class="overlay hover:opacity-80 transition project ux card" style="border-radius: 0px; text-align: left; overflow: hidden;">
                     <div class="thumb-img" style="background-position: center; background-image: url('./img/thumbnails-3.webp'); background-size: 105%; min-height: 225px; width: 100%; margin-bottom: 1em;"></div>
                     <div class="pb-5 px-2">  
                       <div class="text-xl">Lady Lever</div>
@@ -377,7 +394,7 @@
                     <div class="thumb-img" style="background-position: center; background-image: url('./img/thumbnails-2.webp'); background-size: 105%; min-height: 225px; width: 100%; margin-bottom: 1em;"></div>
                     <div class="pb-5 px-2">
                       <div class="text-xl">Makefest</div>
-                      <button type="button" class="py-2 border rounded px-3 py-1 mt-2 disabled:text-white disabled:border-white dark:disabled:text-white disabled:shadow-none dark:disabled:border-white dark:disabled:bg-slate-mid text-sm" disabled>Digital</button>     
+                      <button type="button" class="py-2 border rounded px-3 py-1 mt-2 disabled:text-white disabled:border-white dark:disabled:text-white disabled:shadow-none dark:disabled:border-white dark:disabled:bg-slate-mid text-sm" disabled>Print</button>     
                    </div>  
                   </a>
 
@@ -389,8 +406,8 @@
     <section id="contact-info-details" class="contact-info w-full flex justify-center bg-gray-mid dark:bg-dm-gray text-white py-5">
       <div class="max-w-screen-lg md:flex">
           <div class="info text-lg w-full flex-shrink md:w-8/12 p-10">
-              <p>Having gained considerable experience both in-house and as a freelancer, I have worked as a designer on a host of projects with clients using different skill sets over the years. I'm available for freelance projects and collaborations - email me for a chat.</p>
-              <a class="font-extrabold hover:underline py-10" href="mailto:stevie@sc-design.uk">stevie@sc-design.uk</a>     
+              <p>Having gained considerable experience both in-house and as a freelancer, I have worked as a designer on a host of projects with clients using different skill sets over the years. I'm available for freelance projects and collaborations.</p>
+              <a class="font-extrabold hover:underline py-10 mt-10" href="https://www.sc-design.uk/contact">Send me a message</a>     
           </div>
           <div class="w-full md:w-4/12 text-base flex-shrink self-center px-10 md:p-2">
               <div class="underline underline-offset-auto">Key Skills</div>
@@ -398,7 +415,7 @@
                   <li>Logo Design</li>
                   <li>Brand Guidelines</li>
                   <li>Illustration</li>
-                  <li>UX / UI Design</li>
+                  <li>UI / UX Design</li>
                   <li>Front-end Development</li>
                   <li>Publication Design</li>
               </ol>

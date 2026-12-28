@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stevie Cavanagh | Freelance Graphic Designer based in Liverpool, Merseyside - United Kingdom" />
+    <meta property="og:image" content="img/logo.png"/>
+    <meta name="author" content="Stevie Cavanagh, built using Tailwind CSS and Feather Icons">
+    <link rel="canonical" href="https://www.sc-design.uk" />
+    <meta property="og:site_name" content="SC Design"/>
+    <meta property="og:title" content="SC Design - Freelance Graphic Design based in Liverpool, Merseyside | United Kingdom" />
+    <meta property="og:type" content="website"/>
+    <meta property="og:description" content="Hello, I'm Stevie. A graphic designer working from Liverpool in the UK..."/>
+    <meta property="og:url" content="https://www.sc-design.uk" />
+    <meta property="og:image" content="https://www.sc-design.uk/img/logo.png"/>
+    <link rel="stylesheet" type="text/css" href="./output.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="js/isotope.pkgd.min.js"></script>
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="./img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./img/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    
+    <title>Freelance Graphic Design | Liverpool, Merseyside - UK</title>
+    <style>
+      .thumb-img {
+        height: auto;
+      }
+
+      .selected {
+        --tw-bg-opacity: 1;
+        background-color: rgb(71 70 70 / var(--tw-bg-opacity));
+        border-color: rgb(71 70 70 / var(--tw-bg-opacity));
+      }
+
+      .cls-1 {
+        opacity: .25;
+      }
+
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke: #397dff;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 2px;
+      }
+
+    @media (prefers-color-scheme: dark) {
+
+      .selected {
+        --tw-bg-opacity: 1;
+        background-color: rgb(133 190 255 / var(--tw-bg-opacity));
+        border-color: rgb(133 190 255 / var(--tw-bg-opacity));
+      }
+
+      .cls-1, .cls-2 {
+          fill: none;
+          stroke: #fff !important;
+          stroke-linecap: round;
+          stroke-miterlimit: 10;
+          stroke-width: 2px;
+      }
+
+      .custom-shape-divider-bottom-1668174239 {
+        background-color: #272A32 !important;
+      }
+
+      .badge img {
+        filter: brightness(700%) grayscale(100%);
+      }
+
+      .custom-shape-divider-bottom-1668174239 .shape-fill {
+          fill: #212129 !important;
+      }
+
+      .bg-blue-thumbnail {
+        background-color: #1a63b5;
+      }
+
+    }
+
+    .custom-shape-divider-bottom-1668174239 {
+        width: 100%;
+        overflow: hidden;
+        line-height: 0;
+        /* height: 100px; */
+        height: 80px;
+        background-color: white;
+    }
+
+    .custom-shape-divider-bottom-1668174239 svg {
+        position: relative;
+        display: block;
+        width: calc(100% + 1.3px);
+        /* height: 150px; */
+        height: 80px;
+    }
+    
+    .custom-shape-divider-bottom-1668174239 .shape-fill {
+        fill: #3A7DFF;
+    }
+
+    .project {
+      transition: background 0.4s, box-shadow 0.4s;
+      z-index: 100;
+    }
+
+    .thumb-img {
+      transition: all 0.3s ease-in-out;
+    }
+
+    .badge {
+      top: -150px;
+      left: -150px;
+    }
+
+    .projects-filter li { 
+      cursor: pointer; 
+    }
+
+    /* fluid 3 columns */
+    .grid-sizer,
+      .project { 
+        width: calc(98% / 3); 
+      }
+
+      .gutter-sizer { 
+        width: 1%; 
+      }
+
+      .project {
+        margin-bottom: 1rem;
+      }
+
+      @media (max-width: 1350px) {
+        .badge {
+          top: -155px;
+          left: 0px;
+        }
+
+        .text-2xl {
+          font-size: 1.3rem !important;
+          line-height: 1.6rem !important;
+        }
+
+      }
+
+      @media (max-width: 992px) { 
+
+        .text-2xl {
+          font-size: 1.1rem !important;
+          line-height: 1.5rem !important;
+        }
+
+        .grid-sizer,
+        .project { 
+          width: calc(100%); 
+        }
+
+        .gutter-sizer { 
+          width: 1%; 
+        }
+
+        .project {
+          margin-bottom: 2em;
+        }
+
+      }
+
+
+    </style>
+</head>
+<body class="font-sans dark:bg-slate-light" style="position: fixed;">
+  <div class="loader w-screen h-screen grid place-content-center justify-center bg-white dark:bg-slate-light">
+    <div class="text-5xl">
+      <!-- <i class="fa-solid fa-circle-notch fa-spin text-blue-light"></i> -->
+      <div class="animate-spin spin" style="width: 50px; height: 50px;">
+          <svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30">
+            <circle class="cls-1" cx="15" cy="15" r="10.5"/>
+            <path class="cls-2" d="M15,4.5c2.9,0,5.52,1.18,7.42,3.08s3.08,4.53,3.08,7.42-1.18,5.52-3.08,7.42-4.53,3.08-7.42,3.08-5.52-1.18-7.42-3.08-3.08-4.53-3.08-7.42,1.18-5.52,3.08-7.42"/>
+          </svg>
+      </div>
+    </div>
+  </div>
+  <nav class="bg-white dark:bg-slate-light sticky">
+    <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+      <div class="relative flex h-16 items-center justify-between">
+        <div class="absolute inset-y-0 right-0 flex items-center sm:hidden">
+          <!-- Mobile menu button-->
+          <button id="button" type="button" class="relative inline-flex items-center justify-center rounded-md p-2 text-black dark:text-white dark:hover:text-teal hover:bg-gray-mid dark:hover:bg-black hover:text-white focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white" aria-controls="mobile-menu" aria-expanded="false">
+            <span class="absolute -inset-0.5"></span>
+            <span class="sr-only">Open main menu</span>
+            <!--
+              Icon when menu is closed.
+  
+              Menu open: "hidden", Menu closed: "block"
+            -->
+            <svg class="block h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+            <!--
+              Icon when menu is open.
+  
+              Menu open: "block", Menu closed: "hidden"
+            -->
+            <svg class="hidden h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <div class="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start">
+          <div class="flex flex-1 items-center">
+            <a href="https://www.sc-design.uk/" class="text-xl font-extrabold text-blue-light hover:text-gray-mid dark:text-teal dark:hover:text-white">SC</a>
+          </div>
+          <div class="hidden sm:ml-6 sm:block">
+            <div class="flex space-x-4">
+              <!-- Current: "text-blue-light hover:text-gray-mid hover:text-gray-mid" -->
+              <a href="https://www.sc-design.uk/" class="text-blue-light hover:text-gray-mid dark:text-teal dark:hover:text-gray-300 block rounded-md text-base px-3 py-2 text-sm font-medium">Home</a>
+              <a href="https://www.sc-design.uk/about" class="text-blue-light hover:text-gray-mid dark:text-teal dark:hover:text-gray-300 px-3 py-2 text-sm font-medium">About</a>
+              <a href="https://www.sc-design.uk/contact" class="text-blue-light hover:text-gray-mid dark:text-teal dark:hover:text-gray-300 px-3 py-2 text-sm font-medium">Contact</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Mobile menu, show/hide based on menu state. -->
+    <div class="hidden" id="mobile-menu">
+      <div class="space-y-1 px-2 pb-3 pt-2">
+       <!-- Current: "text-blue-light text-gray-300 hover:bg-gray-mid hover:text-gray-mid" -->
+        <a href="https://www.sc-design.uk/" class="text-blue-light hover:text-gray-mid dark:text-teal dark:hover:text-gray-300 block rounded-md text-base px-3 py-2 text-sm font-medium">Home</a>
+        <a href="https://www.sc-design.uk/about" class="text-blue-light hover:text-gray-mid dark:text-teal dark:hover:text-gray-300 block rounded-md text-base px-3 py-2 text-sm font-medium">About</a>
+        <a href="https://www.sc-design.uk/contact" class="text-blue-light hover:text-gray-mid dark:text-teal dark:hover:text-gray-300 block rounded-md text-base px-3 py-2 text-sm font-medium" aria-current="page">Contact</a>
+      </div>
+    </div>
+  </nav>
+    
+    <section class="w-full h-100 flex-initial justify-center bg-blue-light dark:bg-slate-light text-white p-12">
+        <div class="text-center w-full py-64">
+            <div class="text-5xl font-bold mb-5">Thank you</div>
+            <p class="text-md">Your message has been sent.</p> 
+        </div>
+    </section>
+
+    
+    <footer class="bg-gray-dark dark:bg-black w-full flex p-10">
+        <div class="flex-1 text-white copyright">© Stevie Cavanagh Design</div>
+        <div class="social-media grid grid-cols-2 gap-3 content-center">
+          <a class="footer-link opacity-100 hover:opacity-50 z-10" href="https://www.linkedin.com/in/stevie-cavanagh"><img src="./img/linkedin.svg" alt="Linkedin Social Media Logo" width="25" height="25"></a>
+          <a class="footer-link opacity-100 hover:opacity-50 z-10" href="https://dribbble.com/s-cavanagh"><img src="./img/dribbble.svg" alt="Dribbble Social Media Logo" width="25" height="25"></a>
+        </div>
+    </footer>
+
+  </section>
+
+    <script src="./js/loader.js"></script>
+    <script src="./js/navbar-toggle.js"></script>
+    <script src="./js/isotope-layout.js"></script>
+</body>
+</html>
