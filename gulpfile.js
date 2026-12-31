@@ -1,5 +1,5 @@
 import gulp, { series } from 'gulp';
-import imagemin, {mozjpeg, optipng} from 'gulp-imagemin';
+import imagemin from 'gulp-imagemin';
 
   function copyjs() {
     return gulp.src('src/js/*')
@@ -13,10 +13,7 @@ import imagemin, {mozjpeg, optipng} from 'gulp-imagemin';
 
   function optimiseimages() { 
     return gulp.src('src/img/*', { encoding: false })
-        .pipe(imagemin([
-          mozjpeg({quality: 75, progressive: true}),
-          optipng({optimizationLevel: 5})]
-        ))
+        .pipe(imagemin())
         .pipe(gulp.dest('dist/img'))
   }
 
